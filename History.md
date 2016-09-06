@@ -1,4 +1,4 @@
-*Back Story*
+**Back Story**
 
 Long ago (~1999), I began work on a codebase that would eventually become what is now _Codeprimate_ Elements (a.k.a. `cp-elements`).  Over the years, this codebase has been known by many different names (`jjb-toolbox`, `com.codeprimate`, `cp-commons`).  It has been reorganized (repackaged), redesigned, re-written, re-thought from the ground up, multiple times.  I basically fussed about everything, never being quite satisfied with the result.
 
@@ -38,7 +38,7 @@ While there is much work to do to carefully port my codebases of old into `cp-el
 
 This project represents a culmination of all my best experience, knowledge and skills in what works and what does not when engineering software.
 
-*_So, why the name, "`cp-elements`"?_*
+**_So, why the name, "`cp-elements`"?_**
 
 `cp-elements` is aptly named after the _Periodic Table of Elements_ to signify the basic, indivisible building blocks of software, much like the Periodic Table represents this basic, fundamental elements found in nature that constitute (makes up) all matter in the Universe.
 
@@ -46,9 +46,9 @@ While many of the classes and components of the class library are original ideas
 
 That is the thing about really good software, that stands the test of time... it borrows ideas from others, iterates on those ideas, improves on them, contributes back, which then leads to feedback and ideas for others and thus the cycle continues, always evolving, always improving.  In essence, nothing is original it is is influenced by experience.
 
-*Conclusion*
+**Conclusion**
 
-I hope you enjoy using this Java class library as much as I have enjoyed developing it over the years.
+In closing, I hope you enjoy using this Java class library as much as I have enjoyed developing it over the years.
 
 As always feedback is welcomed.  My goal is to make this this the best it can be as it represents me.
 
